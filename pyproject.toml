@@ -1,0 +1,18 @@
+[project]
+name = "sec-covenant-rl"
+version = "0.1.0"
+description = "Verifiers RL environment for multi-step US SEC 10-K/10-Q credit covenant & financial footnote analysis with deterministic programmatic grading."
+tags = ["finance", "sec-edgar", "tool-use", "credit-covenants", "deterministic-rubric"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "verifiers>=0.1.11",
+    "datasets>=2.19",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sec_covenant_rl"]
